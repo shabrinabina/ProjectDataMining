@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dashboard interaktif pengelompokan provinsi Indonesia berdasarkan indikator pendidikan tahun 2025.">
+  <title>Education Clustering Dashboard | Indonesia 2025</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">ED</div><div><strong>EduCluster</strong><span>INDONESIA · 2025</span></div></div>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav-links">
+        <a class="nav-link active" href="#overview"><span>◫</span> Overview</a>
+        <a class="nav-link" href="#exploration"><span>◷</span> Data Exploration</a>
+        <a class="nav-link" href="#clustering"><span>◎</span> Clustering Results</a>
+        <a class="nav-link" href="#profilization"><span>▤</span> Cluster Profilization</a>
+        <a class="nav-link" href="#comparison"><span>▥</span> Model Comparison</a>
+        <a class="nav-link" href="#province"><span>⌕</span> Provincial Profile</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="mini-orb"></div><p>Exploring education indicators through data mining.</p><span>PROJECT DATA MINING · Kelompok 4</span></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar"><button class="menu-button" id="menuButton" aria-label="Toggle menu">☰</button><div class="breadcrumb">Workspace <span>/</span> <b>Education Dashboard</b></div><div class="topbar-right"><span class="status-dot"></span><span>SDG 4 – Pendidikan Berkualitas (Quality Education)</span></div></header>
+
+      <section class="hero" id="overview">
+        <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> DATA MINING PROJECT</div><h1>Perbandingan Metode K-Means dan Fuzzy C-Means<br><em>dalam Pengelompokan Provinsi di Indonesia Berdasarkan Indikator Pendidikan Tahun 2025</em></h1><p>Eksplorasi data, analisis karakteristik indikator pendidikan, serta perbandingan hasil pengelompokan menggunakan metode K-Means dan Fuzzy C-Means</p><div class="hero-tags"><span>38 Provinces</span><span>6 Indicators</span><span>2 Clustering Methods</span></div></div>
+        <div class="hero-art" aria-hidden="true"><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-center"><span>EDU</span><b>2025</b></div><div class="art-dot dot-a"></div><div class="art-dot dot-b"></div><div class="art-dot dot-c"></div><div class="art-caption">DATA<br>INSIGHTS</div></div>
+      </section>
+
+      <section class="section-block" aria-label="Ringkasan data">
+        <div class="section-heading"><div><div class="eyebrow">AT A GLANCE</div><h2>Project Overview</h2></div><span class="muted-note">Ringkasan dataset penelitian</span></div>
+        <div class="stat-grid">
+          <article class="stat-card"><div class="stat-icon lavender">▦</div><div class="stat-label">Jumlah Provinsi</div><div class="stat-value" id="provinceCount">38</div><div class="stat-foot">Seluruh provinsi Indonesia</div></article>
+          <article class="stat-card"><div class="stat-icon peach">⌁</div><div class="stat-label">Indikator Pendidikan</div><div class="stat-value">06</div><div class="stat-foot">RLS, HLS, dan APS</div></article>
+          <article class="stat-card"><div class="stat-icon mint">◉</div><div class="stat-label">Metode Clustering</div><div class="stat-value">02</div><div class="stat-foot">K-Means & Fuzzy C-Means</div></article>
+          <article class="stat-card"><div class="stat-icon butter">⌗</div><div class="stat-label">Tahun Data</div><div class="stat-value">2025</div><div class="stat-foot">Indikator pendidikan</div></article>
+        </div>
+      </section>
+
+      <section class="section-block" id="exploration">
+        <div class="section-heading"><div><div class="eyebrow">01 / EXPLORE</div><h2>Data Exploration</h2></div><span class="muted-note">Kenali karakteristik indikator</span></div>
+        <div class="content-grid two-col">
+          <article class="panel">
+            <div class="panel-head"><div><h3>Indicator Overview</h3><p>Rata-rata setiap indikator pendidikan</p></div><span class="panel-chip">MEAN</span></div>
+            <div class="chart-wrap"><canvas id="indicatorChart"></canvas><div class="empty-chart" id="indicatorEmpty">Grafik akan tampil setelah data R dimuat.</div></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><h3>Descriptive Statistics</h3><p>Ringkasan karakteristik enam indikator</p></div><span class="panel-chip">SUMMARY</span></div>
+            <div class="table-scroll compact-table"><table><thead><tr><th>INDIKATOR</th><th>MEAN</th><th>MEDIAN</th><th>SD</th><th>MIN</th><th>MAX</th></tr></thead><tbody id="descriptiveTable"><tr><td colspan="6" class="empty-cell">Menunggu data...</td></tr></tbody></table></div>
+          </article>
+        </div>
+        <div class="content-grid two-col exploration-lower">
+          <article class="panel">
+            <div class="panel-head"><div><h3>Correlation Matrix</h3><p>Korelasi Pearson antarindikator pendidikan</p></div><span class="panel-chip">PEARSON</span></div>
+            <div class="heatmap-wrap" id="correlationList"><div class="empty-state">Matriks korelasi akan ditampilkan setelah data tersedia.</div></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><h3>Distribution Explorer</h3><p>Pilih indikator untuk melihat distribusinya</p></div><span class="panel-chip">HISTOGRAM</span></div>
+            <div class="explore-select-wrap"><label for="histogramSelect">INDIKATOR</label><select id="histogramSelect"><option value="RLS_2025">RLS</option><option value="HLS_2025">HLS</option><option value="APS_7_12_2025">APS 7–12</option><option value="APS_13_15_2025">APS 13–15</option><option value="APS_16_18_2025">APS 16–18</option><option value="APS_19_23_2025">APS 19–23</option></select></div>
+            <div class="chart-wrap distribution-chart"><canvas id="histogramChart"></canvas><div class="empty-chart" id="histogramEmpty">Histogram akan tampil setelah data dimuat.</div></div>
+          </article>
+        </div>
+        <article class="panel boxplot-panel">
+          <div class="panel-head"><div><h3>Boxplot of Education Indicators</h3><p>Perbandingan median, kuartil, rentang, dan pencilan setiap indikator</p></div><span class="panel-chip">BOXPLOT</span></div>
+          <div id="boxplotGrid" class="boxplot-grid"><div class="empty-state">Boxplot akan tampil setelah data tersedia.</div></div>
+          <div class="boxplot-legend"><span><i class="legend-line"></i>Whisker</span><span><i class="legend-box"></i>IQR (Q1–Q3)</span><span><i class="legend-median"></i>Median</span><span><i class="legend-outlier"></i>Outlier</span></div>
+        </article>
+      </section>
+
+      <section class="section-block" id="clustering">
+        <div class="section-heading"><div><div class="eyebrow">02 / CLUSTERING</div><h2>Clustering Results</h2></div><span class="muted-note">Eksplorasi hasil pengelompokan</span></div>
+        <div class="control-panel"><div class="control-copy"><b>Atur tampilan hasil</b><span>Pilih metode dan jumlah cluster untuk mengeksplorasi hasil.</span></div><div class="control-group"><label for="methodSelect">METODE</label><select id="methodSelect"><option value="K-Means">K-Means</option><option value="Fuzzy C-Means">Fuzzy C-Means</option></select></div><div class="control-group"><label for="kSelect">JUMLAH CLUSTER</label><select id="kSelect"><option value="2">2 Clusters</option><option value="3">3 Clusters</option><option value="4">4 Clusters</option><option value="5">5 Clusters</option><option value="6">6 Clusters</option></select></div></div>
+        <div class="content-grid two-col cluster-grid"><article class="panel"><div class="panel-head"><div><h3>Cluster Distribution</h3><p id="distributionSubtitle">Jumlah provinsi pada setiap cluster</p></div><span class="panel-chip" id="clusterCountChip">K = 2</span></div><div class="chart-wrap doughnut-wrap"><canvas id="clusterChart"></canvas><div class="empty-chart" id="clusterEmpty">Hasil cluster akan tampil setelah file hasil R dimuat.</div></div><div class="cluster-legend" id="clusterLegend"></div></article>
+        <article class="panel"><div class="panel-head"><div><h3>Cluster Evaluation</h3><p>Nilai evaluasi untuk konfigurasi terpilih</p></div><span class="panel-chip">MODEL METRICS</span></div><div class="metric-stack" id="metricStack"><div class="empty-state">Pilih metode dan jumlah cluster setelah data evaluasi dimuat.</div></div></article></div>
+      </section>
+      
+      <!-- =====================================================
+          CLUSTER PROFILIZATION
+      ===================================================== -->
+      <section class="section-block" id="profilization">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">03 / CLUSTER PROFILIZATION</div>
+            <h2>Cluster Profilization</h2>
+          </div>
+          <span class="muted-note">Karakteristik indikator pada setiap cluster</span>
+        </div>
+
+        <p class="section-description">
+          Profilisasi dilakukan secara terpisah berdasarkan hasil pengelompokan
+          masing-masing metode untuk mengetahui karakteristik rata-rata indikator
+          pendidikan pada setiap cluster.
+        </p>
+
+        <!-- K-MEANS -->
+        <article class="panel profile-panel">
+          <div class="panel-head">
+            <div>
+              <h3>Profilisasi Cluster K-Means</h3>
+              <p>Rata-rata indikator pendidikan berdasarkan hasil K-Means</p>
+            </div>
+            <span class="panel-chip">K-MEANS</span>
+          </div>
+
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>CLUSTER</th>
+                  <th>JUMLAH PROVINSI</th>
+                  <th>RLS</th>
+                  <th>HLS</th>
+                  <th>APS 7–12</th>
+                  <th>APS 13–15</th>
+                  <th>APS 16–18</th>
+                  <th>APS 19–23</th>
+                </tr>
+              </thead>
+              <tbody id="kmeansProfileTable">
+                <tr>
+                  <td colspan="8" class="empty-cell">
+                    Menunggu hasil profilisasi K-Means...
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <!-- FUZZY C-MEANS -->
+        <article class="panel profile-panel">
+          <div class="panel-head">
+            <div>
+              <h3>Profilisasi Cluster Fuzzy C-Means</h3>
+              <p>Rata-rata indikator pendidikan berdasarkan hasil Fuzzy C-Means</p>
+            </div>
+            <span class="panel-chip">FUZZY C-MEANS</span>
+          </div>
+
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>CLUSTER</th>
+                  <th>JUMLAH PROVINSI</th>
+                  <th>RLS</th>
+                  <th>HLS</th>
+                  <th>APS 7–12</th>
+                  <th>APS 13–15</th>
+                  <th>APS 16–18</th>
+                  <th>APS 19–23</th>
+                </tr>
+              </thead>
+              <tbody id="fcmProfileTable">
+                <tr>
+                  <td colspan="8" class="empty-cell">
+                    Menunggu hasil profilisasi Fuzzy C-Means...
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <div class="insight-note">
+          <span class="note-mark">i</span>
+          <p>
+            <b>Catatan interpretasi:</b>
+            Nomor cluster pada K-Means dan Fuzzy C-Means merupakan label
+            pengelompokan masing-masing metode. Oleh karena itu, Cluster 1
+            pada kedua metode tidak selalu menunjukkan kelompok provinsi
+            yang sama. Interpretasi dilakukan berdasarkan karakteristik
+            rata-rata indikator pendidikan.
+          </p>
+        </div>
+      </section>
+
+
+
+
+      <section class="section-block" id="comparison">
+        <div class="section-heading"><div><div class="eyebrow">03 / COMPARISON</div><h2>Model Comparison</h2></div><span class="muted-note">Bandingkan performa kedua metode</span></div>
+        <article class="panel"><div class="panel-head"><div><h3>Silhouette Score by Cluster Count</h3><p>Perbandingan nilai silhouette K-Means dan Fuzzy C-Means (label dominan)</p></div><span class="panel-chip">k = 2–6</span></div><div class="chart-wrap comparison-chart"><canvas id="silhouetteChart"></canvas></div><div class="insight-note"><span class="note-mark">i</span><p><b>Catatan interpretasi:</b> Silhouette Fuzzy C-Means dihitung dari label cluster dominan berdasarkan membership terbesar. Nilai ini membantu perbandingan partisi, tetapi tidak sepenuhnya menggambarkan sifat fuzzy dari FCM.</p></div></article>
+      </section>
+
+      
+      <section class="section-block" id="province">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">05 / PROVINCE DIRECTORY</div>
+            <h2>Provincial Profile</h2>
+          </div>
+          <span class="muted-note">Telusuri hasil pengelompokan setiap provinsi</span>
+        </div>
+
+        <article class="panel">
+          <div class="table-toolbar">
+            <div>
+              <h3>Province Explorer</h3>
+              <p>
+                Lihat hasil pengelompokan seluruh provinsi berdasarkan
+                metode K-Means maupun Fuzzy C-Means.
+              </p>
+            </div>
+
+            <div class="table-filters">
+              <select id="provinceMethod" aria-label="Pilih metode clustering">
+                <option value="K-Means">K-Means</option>
+                <option value="Fuzzy C-Means">Fuzzy C-Means</option>
+              </select>
+
+              <input
+                id="provinceSearch"
+                type="search"
+                placeholder="Cari provinsi..."
+                aria-label="Cari provinsi"
+              >
+
+              <select id="clusterFilter" aria-label="Filter cluster">
+                <option value="all">Semua cluster</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>PROVINSI</th>
+                  <th>CLUSTER</th>
+                  <th>RLS</th>
+                  <th>HLS</th>
+                  <th>APS 7–12</th>
+                  <th>APS 13–15</th>
+                  <th>APS 16–18</th>
+                  <th>APS 19–23</th>
+                  <th>MEMBERSHIP</th>
+                </tr>
+              </thead>
+
+              <tbody id="provinceTable">
+                <tr>
+                  <td colspan="9" class="empty-cell">
+                    Data provinsi akan muncul setelah file hasil R dimuat.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-footer">
+            <span id="tableCount">Menunggu data provinsi</span>
+            <span>Nilai indikator ditampilkan dalam satuan asli.</span>
+          </div>
+        </article>
+      </section>
+
+
+      <footer class="footer"><div class="brand small-brand"><div class="brand-mark">ED</div><div><strong>EduCluster</strong><span>INDONESIA · 2025</span></div></div><p>Dashboard visualisasi hasil penelitian data mining.</p><span>Built for academic exploration · 2025</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
