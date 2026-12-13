@@ -1,0 +1,4351 @@
+{
+  "data": [
+    {
+      "provinsi": "Aceh",
+      "RLS_2025": 10.42,
+      "HLS_2025": 14.4,
+      "APS_7_12_2025": 99.38,
+      "APS_13_15_2025": 97.65,
+      "APS_16_18_2025": 80.94,
+      "APS_19_23_2025": 34.95
+    },
+    {
+      "provinsi": "Bali",
+      "RLS_2025": 10.07,
+      "HLS_2025": 13.63,
+      "APS_7_12_2025": 99.57,
+      "APS_13_15_2025": 98.88,
+      "APS_16_18_2025": 90.68,
+      "APS_19_23_2025": 34.32
+    },
+    {
+      "provinsi": "Banten",
+      "RLS_2025": 9.82,
+      "HLS_2025": 13.11,
+      "APS_7_12_2025": 99.52,
+      "APS_13_15_2025": 97.11,
+      "APS_16_18_2025": 73.84,
+      "APS_19_23_2025": 24.45
+    },
+    {
+      "provinsi": "Bengkulu",
+      "RLS_2025": 9.71,
+      "HLS_2025": 13.76,
+      "APS_7_12_2025": 99.29,
+      "APS_13_15_2025": 97.01,
+      "APS_16_18_2025": 80.48,
+      "APS_19_23_2025": 34.18
+    },
+    {
+      "provinsi": "DI Yogyakarta",
+      "RLS_2025": 10.58,
+      "HLS_2025": 15.78,
+      "APS_7_12_2025": 99.61,
+      "APS_13_15_2025": 99.6,
+      "APS_16_18_2025": 93.03,
+      "APS_19_23_2025": 54.72
+    },
+    {
+      "provinsi": "DKI Jakarta",
+      "RLS_2025": 11.58,
+      "HLS_2025": 13.8,
+      "APS_7_12_2025": 99.32,
+      "APS_13_15_2025": 98.74,
+      "APS_16_18_2025": 88.22,
+      "APS_19_23_2025": 34.21
+    },
+    {
+      "provinsi": "Gorontalo",
+      "RLS_2025": 8.78,
+      "HLS_2025": 13.18,
+      "APS_7_12_2025": 98.85,
+      "APS_13_15_2025": 92.35,
+      "APS_16_18_2025": 72,
+      "APS_19_23_2025": 35.02
+    },
+    {
+      "provinsi": "Jambi",
+      "RLS_2025": 9.32,
+      "HLS_2025": 13.34,
+      "APS_7_12_2025": 99.45,
+      "APS_13_15_2025": 95.59,
+      "APS_16_18_2025": 74.39,
+      "APS_19_23_2025": 25.23
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "RLS_2025": 9.46,
+      "HLS_2025": 13.02,
+      "APS_7_12_2025": 99.5,
+      "APS_13_15_2025": 96.58,
+      "APS_16_18_2025": 75.8,
+      "APS_19_23_2025": 27.98
+    },
+    {
+      "provinsi": "Jawa Tengah",
+      "RLS_2025": 8.62,
+      "HLS_2025": 13.05,
+      "APS_7_12_2025": 99.54,
+      "APS_13_15_2025": 97.05,
+      "APS_16_18_2025": 77.97,
+      "APS_19_23_2025": 27.44
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "RLS_2025": 8.81,
+      "HLS_2025": 13.44,
+      "APS_7_12_2025": 99.28,
+      "APS_13_15_2025": 97.15,
+      "APS_16_18_2025": 80.96,
+      "APS_19_23_2025": 28.9
+    },
+    {
+      "provinsi": "Kalimantan Barat",
+      "RLS_2025": 8.54,
+      "HLS_2025": 12.69,
+      "APS_7_12_2025": 98.95,
+      "APS_13_15_2025": 94.36,
+      "APS_16_18_2025": 70.95,
+      "APS_19_23_2025": 26.84
+    },
+    {
+      "provinsi": "Kalimantan Selatan",
+      "RLS_2025": 9.17,
+      "HLS_2025": 13.12,
+      "APS_7_12_2025": 99.14,
+      "APS_13_15_2025": 93.82,
+      "APS_16_18_2025": 75.16,
+      "APS_19_23_2025": 30.91
+    },
+    {
+      "provinsi": "Kalimantan Tengah",
+      "RLS_2025": 9.36,
+      "HLS_2025": 12.78,
+      "APS_7_12_2025": 99.45,
+      "APS_13_15_2025": 95.74,
+      "APS_16_18_2025": 70.76,
+      "APS_19_23_2025": 24.91
+    },
+    {
+      "provinsi": "Kalimantan Timur",
+      "RLS_2025": 10.3,
+      "HLS_2025": 14.04,
+      "APS_7_12_2025": 99.64,
+      "APS_13_15_2025": 97.34,
+      "APS_16_18_2025": 84.15,
+      "APS_19_23_2025": 33.15
+    },
+    {
+      "provinsi": "Kalimantan Utara",
+      "RLS_2025": 9.69,
+      "HLS_2025": 13.31,
+      "APS_7_12_2025": 99.14,
+      "APS_13_15_2025": 95.96,
+      "APS_16_18_2025": 81.93,
+      "APS_19_23_2025": 29.25
+    },
+    {
+      "provinsi": "Kepulauan Bangka Belitung",
+      "RLS_2025": 9.09,
+      "HLS_2025": 12.5,
+      "APS_7_12_2025": 99.49,
+      "APS_13_15_2025": 92.9,
+      "APS_16_18_2025": 76.03,
+      "APS_19_23_2025": 21.13
+    },
+    {
+      "provinsi": "Kepulauan Riau",
+      "RLS_2025": 10.78,
+      "HLS_2025": 13.28,
+      "APS_7_12_2025": 99.71,
+      "APS_13_15_2025": 98.6,
+      "APS_16_18_2025": 88.24,
+      "APS_19_23_2025": 26.61
+    },
+    {
+      "provinsi": "Lampung",
+      "RLS_2025": 9,
+      "HLS_2025": 12.79,
+      "APS_7_12_2025": 99.62,
+      "APS_13_15_2025": 95.72,
+      "APS_16_18_2025": 75.35,
+      "APS_19_23_2025": 20.68
+    },
+    {
+      "provinsi": "Maluku",
+      "RLS_2025": 10.63,
+      "HLS_2025": 14.1,
+      "APS_7_12_2025": 99.56,
+      "APS_13_15_2025": 97.75,
+      "APS_16_18_2025": 77.28,
+      "APS_19_23_2025": 29.66
+    },
+    {
+      "provinsi": "Maluku Utara",
+      "RLS_2025": 9.78,
+      "HLS_2025": 13.76,
+      "APS_7_12_2025": 99.04,
+      "APS_13_15_2025": 97.08,
+      "APS_16_18_2025": 79.62,
+      "APS_19_23_2025": 25.38
+    },
+    {
+      "provinsi": "Nusa Tenggara Barat",
+      "RLS_2025": 8.87,
+      "HLS_2025": 13.99,
+      "APS_7_12_2025": 99.38,
+      "APS_13_15_2025": 96.92,
+      "APS_16_18_2025": 79.21,
+      "APS_19_23_2025": 28.88
+    },
+    {
+      "provinsi": "Nusa Tenggara Timur",
+      "RLS_2025": 8.88,
+      "HLS_2025": 13.34,
+      "APS_7_12_2025": 98.89,
+      "APS_13_15_2025": 95.44,
+      "APS_16_18_2025": 76.65,
+      "APS_19_23_2025": 31.41
+    },
+    {
+      "provinsi": "Papua",
+      "RLS_2025": 10.65,
+      "HLS_2025": 13.94,
+      "APS_7_12_2025": 97.51,
+      "APS_13_15_2025": 97.32,
+      "APS_16_18_2025": 81.78,
+      "APS_19_23_2025": 38.16
+    },
+    {
+      "provinsi": "Papua Barat",
+      "RLS_2025": 9.9,
+      "HLS_2025": 13.21,
+      "APS_7_12_2025": 97.59,
+      "APS_13_15_2025": 96.22,
+      "APS_16_18_2025": 77.53,
+      "APS_19_23_2025": 34.53
+    },
+    {
+      "provinsi": "Papua Barat Daya",
+      "RLS_2025": 10.6,
+      "HLS_2025": 13.89,
+      "APS_7_12_2025": 98.67,
+      "APS_13_15_2025": 96.38,
+      "APS_16_18_2025": 81.7,
+      "APS_19_23_2025": 35.19
+    },
+    {
+      "provinsi": "Papua Pegunungan",
+      "RLS_2025": 4.76,
+      "HLS_2025": 9.98,
+      "APS_7_12_2025": 82.24,
+      "APS_13_15_2025": 71.08,
+      "APS_16_18_2025": 50.79,
+      "APS_19_23_2025": 12.48
+    },
+    {
+      "provinsi": "Papua Selatan",
+      "RLS_2025": 8.87,
+      "HLS_2025": 12.68,
+      "APS_7_12_2025": 91.65,
+      "APS_13_15_2025": 89.29,
+      "APS_16_18_2025": 66.97,
+      "APS_19_23_2025": 27.57
+    },
+    {
+      "provinsi": "Papua Tengah",
+      "RLS_2025": 6.27,
+      "HLS_2025": 9.64,
+      "APS_7_12_2025": 80.13,
+      "APS_13_15_2025": 67.86,
+      "APS_16_18_2025": 44.61,
+      "APS_19_23_2025": 15.48
+    },
+    {
+      "provinsi": "Riau",
+      "RLS_2025": 9.8,
+      "HLS_2025": 13.44,
+      "APS_7_12_2025": 99.74,
+      "APS_13_15_2025": 95.47,
+      "APS_16_18_2025": 77.42,
+      "APS_19_23_2025": 33.03
+    },
+    {
+      "provinsi": "Sulawesi Barat",
+      "RLS_2025": 8.91,
+      "HLS_2025": 12.9,
+      "APS_7_12_2025": 98.56,
+      "APS_13_15_2025": 92.3,
+      "APS_16_18_2025": 73.22,
+      "APS_19_23_2025": 23.55
+    },
+    {
+      "provinsi": "Sulawesi Selatan",
+      "RLS_2025": 9.38,
+      "HLS_2025": 13.56,
+      "APS_7_12_2025": 99.21,
+      "APS_13_15_2025": 94.22,
+      "APS_16_18_2025": 75.94,
+      "APS_19_23_2025": 33.8
+    },
+    {
+      "provinsi": "Sulawesi Tengah",
+      "RLS_2025": 9.38,
+      "HLS_2025": 13.35,
+      "APS_7_12_2025": 98.56,
+      "APS_13_15_2025": 94.58,
+      "APS_16_18_2025": 75.36,
+      "APS_19_23_2025": 26.5
+    },
+    {
+      "provinsi": "Sulawesi Tenggara",
+      "RLS_2025": 9.9,
+      "HLS_2025": 13.72,
+      "APS_7_12_2025": 99.05,
+      "APS_13_15_2025": 96.53,
+      "APS_16_18_2025": 79.58,
+      "APS_19_23_2025": 33.67
+    },
+    {
+      "provinsi": "Sulawesi Utara",
+      "RLS_2025": 10.1,
+      "HLS_2025": 12.98,
+      "APS_7_12_2025": 99.28,
+      "APS_13_15_2025": 96.11,
+      "APS_16_18_2025": 71.45,
+      "APS_19_23_2025": 25.57
+    },
+    {
+      "provinsi": "Sumatera Barat",
+      "RLS_2025": 10.03,
+      "HLS_2025": 14.31,
+      "APS_7_12_2025": 99.63,
+      "APS_13_15_2025": 97,
+      "APS_16_18_2025": 85.04,
+      "APS_19_23_2025": 38.84
+    },
+    {
+      "provinsi": "Sumatera Selatan",
+      "RLS_2025": 9.28,
+      "HLS_2025": 12.65,
+      "APS_7_12_2025": 99.5,
+      "APS_13_15_2025": 95.68,
+      "APS_16_18_2025": 73.78,
+      "APS_19_23_2025": 21.24
+    },
+    {
+      "provinsi": "Sumatera Utara",
+      "RLS_2025": 10.29,
+      "HLS_2025": 13.5,
+      "APS_7_12_2025": 99.54,
+      "APS_13_15_2025": 97.67,
+      "APS_16_18_2025": 77.51,
+      "APS_19_23_2025": 30.48
+    }
+  ],
+  "descriptive": [
+    {
+      "Variabel": "RLS_2025",
+      "Mean": 9.4574,
+      "Median": 9.575,
+      "SD": 1.19,
+      "Minimum": 4.76,
+      "Maksimum": 11.58,
+      "_row": "RLS_2025"
+    },
+    {
+      "Variabel": "HLS_2025",
+      "Mean": 13.2621,
+      "Median": 13.34,
+      "SD": 1.0283,
+      "Minimum": 9.64,
+      "Maksimum": 15.78,
+      "_row": "HLS_2025"
+    },
+    {
+      "Variabel": "APS_7_12_2025",
+      "Mean": 98.0574,
+      "Median": 99.305,
+      "SD": 4.2488,
+      "Minimum": 80.13,
+      "Maksimum": 99.74,
+      "_row": "APS_7_12_2025"
+    },
+    {
+      "Variabel": "APS_13_15_2025",
+      "Mean": 94.6592,
+      "Median": 96.3,
+      "SD": 6.3586,
+      "Minimum": 67.86,
+      "Maksimum": 99.6,
+      "_row": "APS_13_15_2025"
+    },
+    {
+      "Variabel": "APS_16_18_2025",
+      "Mean": 76.7453,
+      "Median": 77.35,
+      "SD": 8.9507,
+      "Minimum": 44.61,
+      "Maksimum": 93.03,
+      "_row": "APS_16_18_2025"
+    },
+    {
+      "Variabel": "APS_19_23_2025",
+      "Mean": 29.4816,
+      "Median": 29.075,
+      "SD": 7.2077,
+      "Minimum": 12.48,
+      "Maksimum": 54.72,
+      "_row": "APS_19_23_2025"
+    }
+  ],
+  "correlation": {
+    "RLS_2025": {
+      "RLS_2025": 1,
+      "HLS_2025": 0.8371,
+      "APS_7_12_2025": 0.7757,
+      "APS_13_15_2025": 0.8649,
+      "APS_16_18_2025": 0.8454,
+      "APS_19_23_2025": 0.655
+    },
+    "HLS_2025": {
+      "RLS_2025": 0.8371,
+      "HLS_2025": 1,
+      "APS_7_12_2025": 0.8037,
+      "APS_13_15_2025": 0.8792,
+      "APS_16_18_2025": 0.8988,
+      "APS_19_23_2025": 0.8405
+    },
+    "APS_7_12_2025": {
+      "RLS_2025": 0.7757,
+      "HLS_2025": 0.8037,
+      "APS_7_12_2025": 1,
+      "APS_13_15_2025": 0.9607,
+      "APS_16_18_2025": 0.8124,
+      "APS_19_23_2025": 0.4893
+    },
+    "APS_13_15_2025": {
+      "RLS_2025": 0.8649,
+      "HLS_2025": 0.8792,
+      "APS_7_12_2025": 0.9607,
+      "APS_13_15_2025": 1,
+      "APS_16_18_2025": 0.8916,
+      "APS_19_23_2025": 0.5918
+    },
+    "APS_16_18_2025": {
+      "RLS_2025": 0.8454,
+      "HLS_2025": 0.8988,
+      "APS_7_12_2025": 0.8124,
+      "APS_13_15_2025": 0.8916,
+      "APS_16_18_2025": 1,
+      "APS_19_23_2025": 0.7337
+    },
+    "APS_19_23_2025": {
+      "RLS_2025": 0.655,
+      "HLS_2025": 0.8405,
+      "APS_7_12_2025": 0.4893,
+      "APS_13_15_2025": 0.5918,
+      "APS_16_18_2025": 0.7337,
+      "APS_19_23_2025": 1
+    }
+  },
+  "evaluation": [
+    {
+      "Metode": "K-Means",
+      "k": 2,
+      "Silhouette": 0.7958,
+      "SSE": 76.6186,
+      "FPC": null,
+      "PE": null,
+      "XB": null
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 2,
+      "Silhouette": 0.7958,
+      "SSE": null,
+      "FPC": 0.953,
+      "PE": 0.1045,
+      "XB": 0.026
+    },
+    {
+      "Metode": "K-Means",
+      "k": 3,
+      "Silhouette": 0.3828,
+      "SSE": 44.1918,
+      "FPC": null,
+      "PE": null,
+      "XB": null
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 3,
+      "Silhouette": 0.3828,
+      "SSE": null,
+      "FPC": 0.7217,
+      "PE": 0.4644,
+      "XB": 0.2673
+    },
+    {
+      "Metode": "K-Means",
+      "k": 4,
+      "Silhouette": 0.3721,
+      "SSE": 31.0699,
+      "FPC": null,
+      "PE": null,
+      "XB": null
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 4,
+      "Silhouette": 0.2682,
+      "SSE": null,
+      "FPC": 0.5793,
+      "PE": 0.7505,
+      "XB": 0.4071
+    },
+    {
+      "Metode": "K-Means",
+      "k": 5,
+      "Silhouette": 0.2849,
+      "SSE": 24.5218,
+      "FPC": null,
+      "PE": null,
+      "XB": null
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 5,
+      "Silhouette": 0.2727,
+      "SSE": null,
+      "FPC": 0.5623,
+      "PE": 0.8119,
+      "XB": 0.3593
+    },
+    {
+      "Metode": "K-Means",
+      "k": 6,
+      "Silhouette": 0.2942,
+      "SSE": 19.8344,
+      "FPC": null,
+      "PE": null,
+      "XB": null
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 6,
+      "Silhouette": 0.2074,
+      "SSE": null,
+      "FPC": 0.4928,
+      "PE": 0.9934,
+      "XB": 0.4418
+    }
+  ],
+  "models": {
+    "K-Means": {
+      "2": {
+        "assignments": [
+          {
+            "Provinsi": "Aceh",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Bali",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Banten",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Bengkulu",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "DI Yogyakarta",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "DKI Jakarta",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Gorontalo",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jambi",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Barat",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Tengah",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Timur",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Barat",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Selatan",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Tengah",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Timur",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Utara",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kepulauan Bangka Belitung",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kepulauan Riau",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Lampung",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Maluku",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Maluku Utara",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Nusa Tenggara Barat",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Nusa Tenggara Timur",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Barat",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Barat Daya",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Pegunungan",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Selatan",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Tengah",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Riau",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Barat",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Selatan",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Tengah",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Tenggara",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Utara",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Barat",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Selatan",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Utara",
+            "cluster": 2,
+            "membership": 1
+          }
+        ]
+      },
+      "3": {
+        "assignments": [
+          {
+            "Provinsi": "Aceh",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Bali",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Banten",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Bengkulu",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "DI Yogyakarta",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "DKI Jakarta",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Gorontalo",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jambi",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Barat",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Tengah",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Timur",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Barat",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Selatan",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Tengah",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Timur",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Utara",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kepulauan Bangka Belitung",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kepulauan Riau",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Lampung",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Maluku",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Maluku Utara",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Nusa Tenggara Barat",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Nusa Tenggara Timur",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Barat",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Barat Daya",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Pegunungan",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Selatan",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Tengah",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Riau",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Barat",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Selatan",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Tengah",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Tenggara",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Utara",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Barat",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Selatan",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Utara",
+            "cluster": 2,
+            "membership": 1
+          }
+        ]
+      },
+      "4": {
+        "assignments": [
+          {
+            "Provinsi": "Aceh",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Bali",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Banten",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Bengkulu",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "DI Yogyakarta",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "DKI Jakarta",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Gorontalo",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jambi",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Barat",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Tengah",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Timur",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Barat",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Selatan",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Tengah",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Timur",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Utara",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kepulauan Bangka Belitung",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kepulauan Riau",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Lampung",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Maluku",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Maluku Utara",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Nusa Tenggara Barat",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Nusa Tenggara Timur",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Barat",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Barat Daya",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Pegunungan",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Selatan",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Tengah",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Riau",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Barat",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Selatan",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Tengah",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Tenggara",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Utara",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Barat",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Selatan",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Utara",
+            "cluster": 3,
+            "membership": 1
+          }
+        ]
+      },
+      "5": {
+        "assignments": [
+          {
+            "Provinsi": "Aceh",
+            "cluster": 5,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Bali",
+            "cluster": 5,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Banten",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Bengkulu",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "DI Yogyakarta",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "DKI Jakarta",
+            "cluster": 5,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Gorontalo",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jambi",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Barat",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Tengah",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Timur",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Barat",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Selatan",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Tengah",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Timur",
+            "cluster": 5,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Utara",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kepulauan Bangka Belitung",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kepulauan Riau",
+            "cluster": 5,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Lampung",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Maluku",
+            "cluster": 5,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Maluku Utara",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Nusa Tenggara Barat",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Nusa Tenggara Timur",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua",
+            "cluster": 5,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Barat",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Barat Daya",
+            "cluster": 5,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Pegunungan",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Selatan",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Tengah",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Riau",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Barat",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Selatan",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Tengah",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Tenggara",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Utara",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Barat",
+            "cluster": 5,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Selatan",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Utara",
+            "cluster": 4,
+            "membership": 1
+          }
+        ]
+      },
+      "6": {
+        "assignments": [
+          {
+            "Provinsi": "Aceh",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Bali",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Banten",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Bengkulu",
+            "cluster": 6,
+            "membership": 1
+          },
+          {
+            "Provinsi": "DI Yogyakarta",
+            "cluster": 2,
+            "membership": 1
+          },
+          {
+            "Provinsi": "DKI Jakarta",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Gorontalo",
+            "cluster": 6,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jambi",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Barat",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Tengah",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Jawa Timur",
+            "cluster": 6,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Barat",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Selatan",
+            "cluster": 6,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Tengah",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Timur",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kalimantan Utara",
+            "cluster": 6,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kepulauan Bangka Belitung",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Kepulauan Riau",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Lampung",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Maluku",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Maluku Utara",
+            "cluster": 6,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Nusa Tenggara Barat",
+            "cluster": 6,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Nusa Tenggara Timur",
+            "cluster": 6,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Barat",
+            "cluster": 6,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Barat Daya",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Pegunungan",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Selatan",
+            "cluster": 5,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Papua Tengah",
+            "cluster": 4,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Riau",
+            "cluster": 6,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Barat",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Selatan",
+            "cluster": 6,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Tengah",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Tenggara",
+            "cluster": 6,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sulawesi Utara",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Barat",
+            "cluster": 1,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Selatan",
+            "cluster": 3,
+            "membership": 1
+          },
+          {
+            "Provinsi": "Sumatera Utara",
+            "cluster": 6,
+            "membership": 1
+          }
+        ]
+      }
+    },
+    "Fuzzy C-Means": {
+      "2": {
+        "assignments": [
+          {
+            "Provinsi": "Aceh",
+            "cluster": 1,
+            "membership": 0.9808
+          },
+          {
+            "Provinsi": "Bali",
+            "cluster": 1,
+            "membership": 0.9738
+          },
+          {
+            "Provinsi": "Banten",
+            "cluster": 1,
+            "membership": 0.9844
+          },
+          {
+            "Provinsi": "Bengkulu",
+            "cluster": 1,
+            "membership": 0.9943
+          },
+          {
+            "Provinsi": "DI Yogyakarta",
+            "cluster": 1,
+            "membership": 0.8775
+          },
+          {
+            "Provinsi": "DKI Jakarta",
+            "cluster": 1,
+            "membership": 0.9597
+          },
+          {
+            "Provinsi": "Gorontalo",
+            "cluster": 1,
+            "membership": 0.9691
+          },
+          {
+            "Provinsi": "Jambi",
+            "cluster": 1,
+            "membership": 0.9877
+          },
+          {
+            "Provinsi": "Jawa Barat",
+            "cluster": 1,
+            "membership": 0.9939
+          },
+          {
+            "Provinsi": "Jawa Tengah",
+            "cluster": 1,
+            "membership": 0.9829
+          },
+          {
+            "Provinsi": "Jawa Timur",
+            "cluster": 1,
+            "membership": 0.9905
+          },
+          {
+            "Provinsi": "Kalimantan Barat",
+            "cluster": 1,
+            "membership": 0.9561
+          },
+          {
+            "Provinsi": "Kalimantan Selatan",
+            "cluster": 1,
+            "membership": 0.9913
+          },
+          {
+            "Provinsi": "Kalimantan Tengah",
+            "cluster": 1,
+            "membership": 0.9708
+          },
+          {
+            "Provinsi": "Kalimantan Timur",
+            "cluster": 1,
+            "membership": 0.9865
+          },
+          {
+            "Provinsi": "Kalimantan Utara",
+            "cluster": 1,
+            "membership": 0.9973
+          },
+          {
+            "Provinsi": "Kepulauan Bangka Belitung",
+            "cluster": 1,
+            "membership": 0.9479
+          },
+          {
+            "Provinsi": "Kepulauan Riau",
+            "cluster": 1,
+            "membership": 0.9726
+          },
+          {
+            "Provinsi": "Lampung",
+            "cluster": 1,
+            "membership": 0.9574
+          },
+          {
+            "Provinsi": "Maluku",
+            "cluster": 1,
+            "membership": 0.9868
+          },
+          {
+            "Provinsi": "Maluku Utara",
+            "cluster": 1,
+            "membership": 0.9921
+          },
+          {
+            "Provinsi": "Nusa Tenggara Barat",
+            "cluster": 1,
+            "membership": 0.9892
+          },
+          {
+            "Provinsi": "Nusa Tenggara Timur",
+            "cluster": 1,
+            "membership": 0.9919
+          },
+          {
+            "Provinsi": "Papua",
+            "cluster": 1,
+            "membership": 0.9739
+          },
+          {
+            "Provinsi": "Papua Barat",
+            "cluster": 1,
+            "membership": 0.9922
+          },
+          {
+            "Provinsi": "Papua Barat Daya",
+            "cluster": 1,
+            "membership": 0.9843
+          },
+          {
+            "Provinsi": "Papua Pegunungan",
+            "cluster": 2,
+            "membership": 0.9904
+          },
+          {
+            "Provinsi": "Papua Selatan",
+            "cluster": 1,
+            "membership": 0.8404
+          },
+          {
+            "Provinsi": "Papua Tengah",
+            "cluster": 2,
+            "membership": 0.9897
+          },
+          {
+            "Provinsi": "Riau",
+            "cluster": 1,
+            "membership": 0.9973
+          },
+          {
+            "Provinsi": "Sulawesi Barat",
+            "cluster": 1,
+            "membership": 0.9589
+          },
+          {
+            "Provinsi": "Sulawesi Selatan",
+            "cluster": 1,
+            "membership": 0.9933
+          },
+          {
+            "Provinsi": "Sulawesi Tengah",
+            "cluster": 1,
+            "membership": 0.9917
+          },
+          {
+            "Provinsi": "Sulawesi Tenggara",
+            "cluster": 1,
+            "membership": 0.9957
+          },
+          {
+            "Provinsi": "Sulawesi Utara",
+            "cluster": 1,
+            "membership": 0.9797
+          },
+          {
+            "Provinsi": "Sumatera Barat",
+            "cluster": 1,
+            "membership": 0.9716
+          },
+          {
+            "Provinsi": "Sumatera Selatan",
+            "cluster": 1,
+            "membership": 0.9583
+          },
+          {
+            "Provinsi": "Sumatera Utara",
+            "cluster": 1,
+            "membership": 0.9956
+          }
+        ]
+      },
+      "3": {
+        "assignments": [
+          {
+            "Provinsi": "Aceh",
+            "cluster": 2,
+            "membership": 0.9317
+          },
+          {
+            "Provinsi": "Bali",
+            "cluster": 2,
+            "membership": 0.825
+          },
+          {
+            "Provinsi": "Banten",
+            "cluster": 3,
+            "membership": 0.8824
+          },
+          {
+            "Provinsi": "Bengkulu",
+            "cluster": 2,
+            "membership": 0.8831
+          },
+          {
+            "Provinsi": "DI Yogyakarta",
+            "cluster": 2,
+            "membership": 0.6424
+          },
+          {
+            "Provinsi": "DKI Jakarta",
+            "cluster": 2,
+            "membership": 0.8031
+          },
+          {
+            "Provinsi": "Gorontalo",
+            "cluster": 3,
+            "membership": 0.6708
+          },
+          {
+            "Provinsi": "Jambi",
+            "cluster": 3,
+            "membership": 0.9633
+          },
+          {
+            "Provinsi": "Jawa Barat",
+            "cluster": 3,
+            "membership": 0.9517
+          },
+          {
+            "Provinsi": "Jawa Tengah",
+            "cluster": 3,
+            "membership": 0.8784
+          },
+          {
+            "Provinsi": "Jawa Timur",
+            "cluster": 3,
+            "membership": 0.7233
+          },
+          {
+            "Provinsi": "Kalimantan Barat",
+            "cluster": 3,
+            "membership": 0.8809
+          },
+          {
+            "Provinsi": "Kalimantan Selatan",
+            "cluster": 3,
+            "membership": 0.8648
+          },
+          {
+            "Provinsi": "Kalimantan Tengah",
+            "cluster": 3,
+            "membership": 0.9168
+          },
+          {
+            "Provinsi": "Kalimantan Timur",
+            "cluster": 2,
+            "membership": 0.9664
+          },
+          {
+            "Provinsi": "Kalimantan Utara",
+            "cluster": 3,
+            "membership": 0.556
+          },
+          {
+            "Provinsi": "Kepulauan Bangka Belitung",
+            "cluster": 3,
+            "membership": 0.8479
+          },
+          {
+            "Provinsi": "Kepulauan Riau",
+            "cluster": 2,
+            "membership": 0.6343
+          },
+          {
+            "Provinsi": "Lampung",
+            "cluster": 3,
+            "membership": 0.8703
+          },
+          {
+            "Provinsi": "Maluku",
+            "cluster": 2,
+            "membership": 0.7325
+          },
+          {
+            "Provinsi": "Maluku Utara",
+            "cluster": 3,
+            "membership": 0.6532
+          },
+          {
+            "Provinsi": "Nusa Tenggara Barat",
+            "cluster": 3,
+            "membership": 0.6256
+          },
+          {
+            "Provinsi": "Nusa Tenggara Timur",
+            "cluster": 3,
+            "membership": 0.7874
+          },
+          {
+            "Provinsi": "Papua",
+            "cluster": 2,
+            "membership": 0.9054
+          },
+          {
+            "Provinsi": "Papua Barat",
+            "cluster": 2,
+            "membership": 0.629
+          },
+          {
+            "Provinsi": "Papua Barat Daya",
+            "cluster": 2,
+            "membership": 0.965
+          },
+          {
+            "Provinsi": "Papua Pegunungan",
+            "cluster": 1,
+            "membership": 0.9815
+          },
+          {
+            "Provinsi": "Papua Selatan",
+            "cluster": 3,
+            "membership": 0.6342
+          },
+          {
+            "Provinsi": "Papua Tengah",
+            "cluster": 1,
+            "membership": 0.9822
+          },
+          {
+            "Provinsi": "Riau",
+            "cluster": 2,
+            "membership": 0.5972
+          },
+          {
+            "Provinsi": "Sulawesi Barat",
+            "cluster": 3,
+            "membership": 0.9013
+          },
+          {
+            "Provinsi": "Sulawesi Selatan",
+            "cluster": 3,
+            "membership": 0.5303
+          },
+          {
+            "Provinsi": "Sulawesi Tengah",
+            "cluster": 3,
+            "membership": 0.967
+          },
+          {
+            "Provinsi": "Sulawesi Tenggara",
+            "cluster": 2,
+            "membership": 0.8877
+          },
+          {
+            "Provinsi": "Sulawesi Utara",
+            "cluster": 3,
+            "membership": 0.8309
+          },
+          {
+            "Provinsi": "Sumatera Barat",
+            "cluster": 2,
+            "membership": 0.8928
+          },
+          {
+            "Provinsi": "Sumatera Selatan",
+            "cluster": 3,
+            "membership": 0.8754
+          },
+          {
+            "Provinsi": "Sumatera Utara",
+            "cluster": 2,
+            "membership": 0.641
+          }
+        ]
+      },
+      "4": {
+        "assignments": [
+          {
+            "Provinsi": "Aceh",
+            "cluster": 4,
+            "membership": 0.8411
+          },
+          {
+            "Provinsi": "Bali",
+            "cluster": 4,
+            "membership": 0.6527
+          },
+          {
+            "Provinsi": "Banten",
+            "cluster": 1,
+            "membership": 0.7468
+          },
+          {
+            "Provinsi": "Bengkulu",
+            "cluster": 2,
+            "membership": 0.6292
+          },
+          {
+            "Provinsi": "DI Yogyakarta",
+            "cluster": 4,
+            "membership": 0.4965
+          },
+          {
+            "Provinsi": "DKI Jakarta",
+            "cluster": 4,
+            "membership": 0.6937
+          },
+          {
+            "Provinsi": "Gorontalo",
+            "cluster": 2,
+            "membership": 0.5016
+          },
+          {
+            "Provinsi": "Jambi",
+            "cluster": 1,
+            "membership": 0.8513
+          },
+          {
+            "Provinsi": "Jawa Barat",
+            "cluster": 1,
+            "membership": 0.6188
+          },
+          {
+            "Provinsi": "Jawa Tengah",
+            "cluster": 1,
+            "membership": 0.5842
+          },
+          {
+            "Provinsi": "Jawa Timur",
+            "cluster": 2,
+            "membership": 0.5726
+          },
+          {
+            "Provinsi": "Kalimantan Barat",
+            "cluster": 1,
+            "membership": 0.7446
+          },
+          {
+            "Provinsi": "Kalimantan Selatan",
+            "cluster": 2,
+            "membership": 0.561
+          },
+          {
+            "Provinsi": "Kalimantan Tengah",
+            "cluster": 1,
+            "membership": 0.8803
+          },
+          {
+            "Provinsi": "Kalimantan Timur",
+            "cluster": 4,
+            "membership": 0.8619
+          },
+          {
+            "Provinsi": "Kalimantan Utara",
+            "cluster": 2,
+            "membership": 0.7079
+          },
+          {
+            "Provinsi": "Kepulauan Bangka Belitung",
+            "cluster": 1,
+            "membership": 0.7754
+          },
+          {
+            "Provinsi": "Kepulauan Riau",
+            "cluster": 4,
+            "membership": 0.4166
+          },
+          {
+            "Provinsi": "Lampung",
+            "cluster": 1,
+            "membership": 0.8177
+          },
+          {
+            "Provinsi": "Maluku",
+            "cluster": 4,
+            "membership": 0.4245
+          },
+          {
+            "Provinsi": "Maluku Utara",
+            "cluster": 2,
+            "membership": 0.4826
+          },
+          {
+            "Provinsi": "Nusa Tenggara Barat",
+            "cluster": 2,
+            "membership": 0.5835
+          },
+          {
+            "Provinsi": "Nusa Tenggara Timur",
+            "cluster": 2,
+            "membership": 0.6697
+          },
+          {
+            "Provinsi": "Papua",
+            "cluster": 4,
+            "membership": 0.8195
+          },
+          {
+            "Provinsi": "Papua Barat",
+            "cluster": 2,
+            "membership": 0.6779
+          },
+          {
+            "Provinsi": "Papua Barat Daya",
+            "cluster": 4,
+            "membership": 0.879
+          },
+          {
+            "Provinsi": "Papua Pegunungan",
+            "cluster": 3,
+            "membership": 0.9723
+          },
+          {
+            "Provinsi": "Papua Selatan",
+            "cluster": 1,
+            "membership": 0.4573
+          },
+          {
+            "Provinsi": "Papua Tengah",
+            "cluster": 3,
+            "membership": 0.9738
+          },
+          {
+            "Provinsi": "Riau",
+            "cluster": 2,
+            "membership": 0.8687
+          },
+          {
+            "Provinsi": "Sulawesi Barat",
+            "cluster": 1,
+            "membership": 0.8417
+          },
+          {
+            "Provinsi": "Sulawesi Selatan",
+            "cluster": 2,
+            "membership": 0.7883
+          },
+          {
+            "Provinsi": "Sulawesi Tengah",
+            "cluster": 1,
+            "membership": 0.7241
+          },
+          {
+            "Provinsi": "Sulawesi Tenggara",
+            "cluster": 2,
+            "membership": 0.6757
+          },
+          {
+            "Provinsi": "Sulawesi Utara",
+            "cluster": 1,
+            "membership": 0.6621
+          },
+          {
+            "Provinsi": "Sumatera Barat",
+            "cluster": 4,
+            "membership": 0.8084
+          },
+          {
+            "Provinsi": "Sumatera Selatan",
+            "cluster": 1,
+            "membership": 0.8425
+          },
+          {
+            "Provinsi": "Sumatera Utara",
+            "cluster": 2,
+            "membership": 0.6153
+          }
+        ]
+      },
+      "5": {
+        "assignments": [
+          {
+            "Provinsi": "Aceh",
+            "cluster": 3,
+            "membership": 0.8353
+          },
+          {
+            "Provinsi": "Bali",
+            "cluster": 3,
+            "membership": 0.6391
+          },
+          {
+            "Provinsi": "Banten",
+            "cluster": 1,
+            "membership": 0.6816
+          },
+          {
+            "Provinsi": "Bengkulu",
+            "cluster": 3,
+            "membership": 0.5739
+          },
+          {
+            "Provinsi": "DI Yogyakarta",
+            "cluster": 5,
+            "membership": 0.9984
+          },
+          {
+            "Provinsi": "DKI Jakarta",
+            "cluster": 3,
+            "membership": 0.6384
+          },
+          {
+            "Provinsi": "Gorontalo",
+            "cluster": 2,
+            "membership": 0.5335
+          },
+          {
+            "Provinsi": "Jambi",
+            "cluster": 1,
+            "membership": 0.7288
+          },
+          {
+            "Provinsi": "Jawa Barat",
+            "cluster": 2,
+            "membership": 0.5152
+          },
+          {
+            "Provinsi": "Jawa Tengah",
+            "cluster": 2,
+            "membership": 0.4552
+          },
+          {
+            "Provinsi": "Jawa Timur",
+            "cluster": 2,
+            "membership": 0.6386
+          },
+          {
+            "Provinsi": "Kalimantan Barat",
+            "cluster": 1,
+            "membership": 0.6745
+          },
+          {
+            "Provinsi": "Kalimantan Selatan",
+            "cluster": 2,
+            "membership": 0.738
+          },
+          {
+            "Provinsi": "Kalimantan Tengah",
+            "cluster": 1,
+            "membership": 0.8633
+          },
+          {
+            "Provinsi": "Kalimantan Timur",
+            "cluster": 3,
+            "membership": 0.9349
+          },
+          {
+            "Provinsi": "Kalimantan Utara",
+            "cluster": 2,
+            "membership": 0.6334
+          },
+          {
+            "Provinsi": "Kepulauan Bangka Belitung",
+            "cluster": 1,
+            "membership": 0.7627
+          },
+          {
+            "Provinsi": "Kepulauan Riau",
+            "cluster": 3,
+            "membership": 0.4665
+          },
+          {
+            "Provinsi": "Lampung",
+            "cluster": 1,
+            "membership": 0.8099
+          },
+          {
+            "Provinsi": "Maluku",
+            "cluster": 3,
+            "membership": 0.5611
+          },
+          {
+            "Provinsi": "Maluku Utara",
+            "cluster": 2,
+            "membership": 0.4622
+          },
+          {
+            "Provinsi": "Nusa Tenggara Barat",
+            "cluster": 2,
+            "membership": 0.5949
+          },
+          {
+            "Provinsi": "Nusa Tenggara Timur",
+            "cluster": 2,
+            "membership": 0.8081
+          },
+          {
+            "Provinsi": "Papua",
+            "cluster": 3,
+            "membership": 0.7671
+          },
+          {
+            "Provinsi": "Papua Barat",
+            "cluster": 2,
+            "membership": 0.531
+          },
+          {
+            "Provinsi": "Papua Barat Daya",
+            "cluster": 3,
+            "membership": 0.9248
+          },
+          {
+            "Provinsi": "Papua Pegunungan",
+            "cluster": 4,
+            "membership": 0.9667
+          },
+          {
+            "Provinsi": "Papua Selatan",
+            "cluster": 1,
+            "membership": 0.4091
+          },
+          {
+            "Provinsi": "Papua Tengah",
+            "cluster": 4,
+            "membership": 0.9686
+          },
+          {
+            "Provinsi": "Riau",
+            "cluster": 2,
+            "membership": 0.682
+          },
+          {
+            "Provinsi": "Sulawesi Barat",
+            "cluster": 1,
+            "membership": 0.8171
+          },
+          {
+            "Provinsi": "Sulawesi Selatan",
+            "cluster": 2,
+            "membership": 0.7362
+          },
+          {
+            "Provinsi": "Sulawesi Tengah",
+            "cluster": 1,
+            "membership": 0.5233
+          },
+          {
+            "Provinsi": "Sulawesi Tenggara",
+            "cluster": 3,
+            "membership": 0.5925
+          },
+          {
+            "Provinsi": "Sulawesi Utara",
+            "cluster": 1,
+            "membership": 0.6047
+          },
+          {
+            "Provinsi": "Sumatera Barat",
+            "cluster": 3,
+            "membership": 0.7005
+          },
+          {
+            "Provinsi": "Sumatera Selatan",
+            "cluster": 1,
+            "membership": 0.8491
+          },
+          {
+            "Provinsi": "Sumatera Utara",
+            "cluster": 2,
+            "membership": 0.4261
+          }
+        ]
+      },
+      "6": {
+        "assignments": [
+          {
+            "Provinsi": "Aceh",
+            "cluster": 6,
+            "membership": 0.7414
+          },
+          {
+            "Provinsi": "Bali",
+            "cluster": 6,
+            "membership": 0.522
+          },
+          {
+            "Provinsi": "Banten",
+            "cluster": 2,
+            "membership": 0.4613
+          },
+          {
+            "Provinsi": "Bengkulu",
+            "cluster": 4,
+            "membership": 0.662
+          },
+          {
+            "Provinsi": "DI Yogyakarta",
+            "cluster": 1,
+            "membership": 0.9994
+          },
+          {
+            "Provinsi": "DKI Jakarta",
+            "cluster": 6,
+            "membership": 0.5619
+          },
+          {
+            "Provinsi": "Gorontalo",
+            "cluster": 3,
+            "membership": 0.3912
+          },
+          {
+            "Provinsi": "Jambi",
+            "cluster": 3,
+            "membership": 0.4749
+          },
+          {
+            "Provinsi": "Jawa Barat",
+            "cluster": 3,
+            "membership": 0.6855
+          },
+          {
+            "Provinsi": "Jawa Tengah",
+            "cluster": 3,
+            "membership": 0.542
+          },
+          {
+            "Provinsi": "Jawa Timur",
+            "cluster": 3,
+            "membership": 0.5034
+          },
+          {
+            "Provinsi": "Kalimantan Barat",
+            "cluster": 2,
+            "membership": 0.5316
+          },
+          {
+            "Provinsi": "Kalimantan Selatan",
+            "cluster": 3,
+            "membership": 0.6668
+          },
+          {
+            "Provinsi": "Kalimantan Tengah",
+            "cluster": 2,
+            "membership": 0.7407
+          },
+          {
+            "Provinsi": "Kalimantan Timur",
+            "cluster": 6,
+            "membership": 0.8561
+          },
+          {
+            "Provinsi": "Kalimantan Utara",
+            "cluster": 4,
+            "membership": 0.4782
+          },
+          {
+            "Provinsi": "Kepulauan Bangka Belitung",
+            "cluster": 2,
+            "membership": 0.7359
+          },
+          {
+            "Provinsi": "Kepulauan Riau",
+            "cluster": 6,
+            "membership": 0.3444
+          },
+          {
+            "Provinsi": "Lampung",
+            "cluster": 2,
+            "membership": 0.781
+          },
+          {
+            "Provinsi": "Maluku",
+            "cluster": 6,
+            "membership": 0.3649
+          },
+          {
+            "Provinsi": "Maluku Utara",
+            "cluster": 3,
+            "membership": 0.3521
+          },
+          {
+            "Provinsi": "Nusa Tenggara Barat",
+            "cluster": 3,
+            "membership": 0.4165
+          },
+          {
+            "Provinsi": "Nusa Tenggara Timur",
+            "cluster": 3,
+            "membership": 0.6351
+          },
+          {
+            "Provinsi": "Papua",
+            "cluster": 6,
+            "membership": 0.6773
+          },
+          {
+            "Provinsi": "Papua Barat",
+            "cluster": 4,
+            "membership": 0.5819
+          },
+          {
+            "Provinsi": "Papua Barat Daya",
+            "cluster": 6,
+            "membership": 0.8579
+          },
+          {
+            "Provinsi": "Papua Pegunungan",
+            "cluster": 5,
+            "membership": 0.9575
+          },
+          {
+            "Provinsi": "Papua Selatan",
+            "cluster": 2,
+            "membership": 0.319
+          },
+          {
+            "Provinsi": "Papua Tengah",
+            "cluster": 5,
+            "membership": 0.9602
+          },
+          {
+            "Provinsi": "Riau",
+            "cluster": 4,
+            "membership": 0.8107
+          },
+          {
+            "Provinsi": "Sulawesi Barat",
+            "cluster": 2,
+            "membership": 0.7514
+          },
+          {
+            "Provinsi": "Sulawesi Selatan",
+            "cluster": 4,
+            "membership": 0.5118
+          },
+          {
+            "Provinsi": "Sulawesi Tengah",
+            "cluster": 3,
+            "membership": 0.6674
+          },
+          {
+            "Provinsi": "Sulawesi Tenggara",
+            "cluster": 4,
+            "membership": 0.7894
+          },
+          {
+            "Provinsi": "Sulawesi Utara",
+            "cluster": 2,
+            "membership": 0.4175
+          },
+          {
+            "Provinsi": "Sumatera Barat",
+            "cluster": 6,
+            "membership": 0.6149
+          },
+          {
+            "Provinsi": "Sumatera Selatan",
+            "cluster": 2,
+            "membership": 0.8429
+          },
+          {
+            "Provinsi": "Sumatera Utara",
+            "cluster": 4,
+            "membership": 0.5826
+          }
+        ]
+      }
+    }
+  },
+  "distribution": [
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 2,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 36
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 2,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "K-Means",
+      "k": 2,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "K-Means",
+      "k": 2,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 36
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 3,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 3,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 15
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 3,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 21
+    },
+    {
+      "Metode": "K-Means",
+      "k": 3,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "K-Means",
+      "k": 3,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 15
+    },
+    {
+      "Metode": "K-Means",
+      "k": 3,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 21
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 4,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 13
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 4,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 13
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 4,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 4,
+      "Cluster": "4",
+      "Jumlah_Provinsi": 10
+    },
+    {
+      "Metode": "K-Means",
+      "k": 4,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "K-Means",
+      "k": 4,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 1
+    },
+    {
+      "Metode": "K-Means",
+      "k": 4,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 15
+    },
+    {
+      "Metode": "K-Means",
+      "k": 4,
+      "Cluster": "4",
+      "Jumlah_Provinsi": 20
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 5,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 11
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 5,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 13
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 5,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 11
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 5,
+      "Cluster": "4",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 5,
+      "Cluster": "5",
+      "Jumlah_Provinsi": 1
+    },
+    {
+      "Metode": "K-Means",
+      "k": 5,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 1
+    },
+    {
+      "Metode": "K-Means",
+      "k": 5,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 13
+    },
+    {
+      "Metode": "K-Means",
+      "k": 5,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "K-Means",
+      "k": 5,
+      "Cluster": "4",
+      "Jumlah_Provinsi": 13
+    },
+    {
+      "Metode": "K-Means",
+      "k": 5,
+      "Cluster": "5",
+      "Jumlah_Provinsi": 9
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 6,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 1
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 6,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 9
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 6,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 10
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 6,
+      "Cluster": "4",
+      "Jumlah_Provinsi": 7
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 6,
+      "Cluster": "5",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 6,
+      "Cluster": "6",
+      "Jumlah_Provinsi": 9
+    },
+    {
+      "Metode": "K-Means",
+      "k": 6,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 9
+    },
+    {
+      "Metode": "K-Means",
+      "k": 6,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 1
+    },
+    {
+      "Metode": "K-Means",
+      "k": 6,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 12
+    },
+    {
+      "Metode": "K-Means",
+      "k": 6,
+      "Cluster": "4",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "K-Means",
+      "k": 6,
+      "Cluster": "5",
+      "Jumlah_Provinsi": 1
+    },
+    {
+      "Metode": "K-Means",
+      "k": 6,
+      "Cluster": "6",
+      "Jumlah_Provinsi": 13
+    }
+  ],
+  "profiles": {
+    "KMeans": [
+      {
+        "Cluster": "1",
+        "Jumlah_Provinsi": 2,
+        "RLS_2025": 5.515,
+        "HLS_2025": 9.81,
+        "APS_7_12_2025": 81.185,
+        "APS_13_15_2025": 69.47,
+        "APS_16_18_2025": 47.7,
+        "APS_19_23_2025": 13.98
+      },
+      {
+        "Cluster": "2",
+        "Jumlah_Provinsi": 36,
+        "RLS_2025": 9.6764,
+        "HLS_2025": 13.4539,
+        "APS_7_12_2025": 98.9947,
+        "APS_13_15_2025": 96.0586,
+        "APS_16_18_2025": 78.3589,
+        "APS_19_23_2025": 30.3428
+      }
+    ],
+    "FCM": [
+      {
+        "Cluster": "1",
+        "Jumlah_Provinsi": 36,
+        "RLS_2025": 9.6764,
+        "HLS_2025": 13.4539,
+        "APS_7_12_2025": 98.9947,
+        "APS_13_15_2025": 96.0586,
+        "APS_16_18_2025": 78.3589,
+        "APS_19_23_2025": 30.3428
+      },
+      {
+        "Cluster": "2",
+        "Jumlah_Provinsi": 2,
+        "RLS_2025": 5.515,
+        "HLS_2025": 9.81,
+        "APS_7_12_2025": 81.185,
+        "APS_13_15_2025": 69.47,
+        "APS_16_18_2025": 47.7,
+        "APS_19_23_2025": 13.98
+      }
+    ]
+  },
+  "membership_fcm": [
+    {
+      "Provinsi": "Aceh",
+      "Membership_Cluster_1": 0.9808,
+      "Membership_Cluster_2": 0.0192,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9808
+    },
+    {
+      "Provinsi": "Bali",
+      "Membership_Cluster_1": 0.9738,
+      "Membership_Cluster_2": 0.0262,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9738
+    },
+    {
+      "Provinsi": "Banten",
+      "Membership_Cluster_1": 0.9844,
+      "Membership_Cluster_2": 0.0156,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9844
+    },
+    {
+      "Provinsi": "Bengkulu",
+      "Membership_Cluster_1": 0.9943,
+      "Membership_Cluster_2": 0.0057,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9943
+    },
+    {
+      "Provinsi": "DI Yogyakarta",
+      "Membership_Cluster_1": 0.8775,
+      "Membership_Cluster_2": 0.1225,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.8775
+    },
+    {
+      "Provinsi": "DKI Jakarta",
+      "Membership_Cluster_1": 0.9597,
+      "Membership_Cluster_2": 0.0403,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9597
+    },
+    {
+      "Provinsi": "Gorontalo",
+      "Membership_Cluster_1": 0.9691,
+      "Membership_Cluster_2": 0.0309,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9691
+    },
+    {
+      "Provinsi": "Jambi",
+      "Membership_Cluster_1": 0.9877,
+      "Membership_Cluster_2": 0.0123,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9877
+    },
+    {
+      "Provinsi": "Jawa Barat",
+      "Membership_Cluster_1": 0.9939,
+      "Membership_Cluster_2": 0.0061,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9939
+    },
+    {
+      "Provinsi": "Jawa Tengah",
+      "Membership_Cluster_1": 0.9829,
+      "Membership_Cluster_2": 0.0171,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9829
+    },
+    {
+      "Provinsi": "Jawa Timur",
+      "Membership_Cluster_1": 0.9905,
+      "Membership_Cluster_2": 0.0095,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9905
+    },
+    {
+      "Provinsi": "Kalimantan Barat",
+      "Membership_Cluster_1": 0.9561,
+      "Membership_Cluster_2": 0.0439,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9561
+    },
+    {
+      "Provinsi": "Kalimantan Selatan",
+      "Membership_Cluster_1": 0.9913,
+      "Membership_Cluster_2": 0.0087,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9913
+    },
+    {
+      "Provinsi": "Kalimantan Tengah",
+      "Membership_Cluster_1": 0.9708,
+      "Membership_Cluster_2": 0.0292,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9708
+    },
+    {
+      "Provinsi": "Kalimantan Timur",
+      "Membership_Cluster_1": 0.9865,
+      "Membership_Cluster_2": 0.0135,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9865
+    },
+    {
+      "Provinsi": "Kalimantan Utara",
+      "Membership_Cluster_1": 0.9973,
+      "Membership_Cluster_2": 0.0027,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9973
+    },
+    {
+      "Provinsi": "Kepulauan Bangka Belitung",
+      "Membership_Cluster_1": 0.9479,
+      "Membership_Cluster_2": 0.0521,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9479
+    },
+    {
+      "Provinsi": "Kepulauan Riau",
+      "Membership_Cluster_1": 0.9726,
+      "Membership_Cluster_2": 0.0274,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9726
+    },
+    {
+      "Provinsi": "Lampung",
+      "Membership_Cluster_1": 0.9574,
+      "Membership_Cluster_2": 0.0426,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9574
+    },
+    {
+      "Provinsi": "Maluku",
+      "Membership_Cluster_1": 0.9868,
+      "Membership_Cluster_2": 0.0132,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9868
+    },
+    {
+      "Provinsi": "Maluku Utara",
+      "Membership_Cluster_1": 0.9921,
+      "Membership_Cluster_2": 0.0079,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9921
+    },
+    {
+      "Provinsi": "Nusa Tenggara Barat",
+      "Membership_Cluster_1": 0.9892,
+      "Membership_Cluster_2": 0.0108,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9892
+    },
+    {
+      "Provinsi": "Nusa Tenggara Timur",
+      "Membership_Cluster_1": 0.9919,
+      "Membership_Cluster_2": 0.0081,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9919
+    },
+    {
+      "Provinsi": "Papua",
+      "Membership_Cluster_1": 0.9739,
+      "Membership_Cluster_2": 0.0261,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9739
+    },
+    {
+      "Provinsi": "Papua Barat",
+      "Membership_Cluster_1": 0.9922,
+      "Membership_Cluster_2": 0.0078,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9922
+    },
+    {
+      "Provinsi": "Papua Barat Daya",
+      "Membership_Cluster_1": 0.9843,
+      "Membership_Cluster_2": 0.0157,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9843
+    },
+    {
+      "Provinsi": "Papua Pegunungan",
+      "Membership_Cluster_1": 0.0096,
+      "Membership_Cluster_2": 0.9904,
+      "Cluster_Dominan": 2,
+      "Membership_Tertinggi": 0.9904
+    },
+    {
+      "Provinsi": "Papua Selatan",
+      "Membership_Cluster_1": 0.8404,
+      "Membership_Cluster_2": 0.1596,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.8404
+    },
+    {
+      "Provinsi": "Papua Tengah",
+      "Membership_Cluster_1": 0.0103,
+      "Membership_Cluster_2": 0.9897,
+      "Cluster_Dominan": 2,
+      "Membership_Tertinggi": 0.9897
+    },
+    {
+      "Provinsi": "Riau",
+      "Membership_Cluster_1": 0.9973,
+      "Membership_Cluster_2": 0.0027,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9973
+    },
+    {
+      "Provinsi": "Sulawesi Barat",
+      "Membership_Cluster_1": 0.9589,
+      "Membership_Cluster_2": 0.0411,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9589
+    },
+    {
+      "Provinsi": "Sulawesi Selatan",
+      "Membership_Cluster_1": 0.9933,
+      "Membership_Cluster_2": 0.0067,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9933
+    },
+    {
+      "Provinsi": "Sulawesi Tengah",
+      "Membership_Cluster_1": 0.9917,
+      "Membership_Cluster_2": 0.0083,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9917
+    },
+    {
+      "Provinsi": "Sulawesi Tenggara",
+      "Membership_Cluster_1": 0.9957,
+      "Membership_Cluster_2": 0.0043,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9957
+    },
+    {
+      "Provinsi": "Sulawesi Utara",
+      "Membership_Cluster_1": 0.9797,
+      "Membership_Cluster_2": 0.0203,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9797
+    },
+    {
+      "Provinsi": "Sumatera Barat",
+      "Membership_Cluster_1": 0.9716,
+      "Membership_Cluster_2": 0.0284,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9716
+    },
+    {
+      "Provinsi": "Sumatera Selatan",
+      "Membership_Cluster_1": 0.9583,
+      "Membership_Cluster_2": 0.0417,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9583
+    },
+    {
+      "Provinsi": "Sumatera Utara",
+      "Membership_Cluster_1": 0.9956,
+      "Membership_Cluster_2": 0.0044,
+      "Cluster_Dominan": 1,
+      "Membership_Tertinggi": 0.9956
+    }
+  ],
+  "pca": [
+    {
+      "Provinsi": "Aceh",
+      "PC1": -1.5988,
+      "PC2": -0.457,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Bali",
+      "PC1": -1.6892,
+      "PC2": -0.2009,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Banten",
+      "PC1": 0.0187,
+      "PC2": 0.8995,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Bengkulu",
+      "PC1": -0.9754,
+      "PC2": -0.3312,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "DI Yogyakarta",
+      "PC1": -3.9194,
+      "PC2": -2.7469,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "DKI Jakarta",
+      "PC1": -2.1245,
+      "PC2": -0.163,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Gorontalo",
+      "PC1": 0.3055,
+      "PC2": -0.6303,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Jambi",
+      "PC1": 0.1392,
+      "PC2": 0.6501,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Jawa Barat",
+      "PC1": -0.0466,
+      "PC2": 0.482,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Jawa Tengah",
+      "PC1": 0.1173,
+      "PC2": 0.507,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Jawa Timur",
+      "PC1": -0.3069,
+      "PC2": 0.2492,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Kalimantan Barat",
+      "PC1": 0.8955,
+      "PC2": 0.4501,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Kalimantan Selatan",
+      "PC1": 0.1192,
+      "PC2": -0.0546,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Kalimantan Tengah",
+      "PC1": 0.5384,
+      "PC2": 0.8186,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Kalimantan Timur",
+      "PC1": -1.4756,
+      "PC2": -0.1964,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Kalimantan Utara",
+      "PC1": -0.525,
+      "PC2": 0.2067,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Kepulauan Bangka Belitung",
+      "PC1": 0.8685,
+      "PC2": 1.0992,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Kepulauan Riau",
+      "PC1": -1.291,
+      "PC2": 0.7445,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Lampung",
+      "PC1": 0.6301,
+      "PC2": 1.2513,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Maluku",
+      "PC1": -1.1382,
+      "PC2": 0.2192,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Maluku Utara",
+      "PC1": -0.513,
+      "PC2": 0.5912,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Nusa Tenggara Barat",
+      "PC1": -0.4678,
+      "PC2": 0.15,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Nusa Tenggara Timur",
+      "PC1": -0.0539,
+      "PC2": -0.117,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Papua",
+      "PC1": -1.4825,
+      "PC2": -0.9324,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Papua Barat",
+      "PC1": -0.4736,
+      "PC2": -0.4774,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Papua Barat Daya",
+      "PC1": -1.3424,
+      "PC2": -0.5226,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Papua Pegunungan",
+      "PC1": 8.1268,
+      "PC2": -0.8072,
+      "Cluster_KMeans": "1",
+      "Cluster_FCM": "2"
+    },
+    {
+      "Provinsi": "Papua Selatan",
+      "PC1": 1.9683,
+      "PC2": -0.7116,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Papua Tengah",
+      "PC1": 8.3138,
+      "PC2": -1.3674,
+      "Cluster_KMeans": "1",
+      "Cluster_FCM": "2"
+    },
+    {
+      "Provinsi": "Riau",
+      "PC1": -0.6095,
+      "PC2": -0.1584,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Sulawesi Barat",
+      "PC1": 0.907,
+      "PC2": 0.6192,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Sulawesi Selatan",
+      "PC1": -0.3483,
+      "PC2": -0.4125,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Sulawesi Tengah",
+      "PC1": 0.1583,
+      "PC2": 0.3554,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Sulawesi Tenggara",
+      "PC1": -0.9016,
+      "PC2": -0.308,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Sulawesi Utara",
+      "PC1": 0.1262,
+      "PC2": 0.749,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Sumatera Barat",
+      "PC1": -1.7904,
+      "PC2": -0.8968,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Sumatera Selatan",
+      "PC1": 0.654,
+      "PC2": 1.2249,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    },
+    {
+      "Provinsi": "Sumatera Utara",
+      "PC1": -0.8131,
+      "PC2": 0.2243,
+      "Cluster_KMeans": "2",
+      "Cluster_FCM": "1"
+    }
+  ],
+  "information": {
+    "jumlah_provinsi": 38,
+    "jumlah_indikator": 6,
+    "indikator": ["RLS_2025", "HLS_2025", "APS_7_12_2025", "APS_13_15_2025", "APS_16_18_2025", "APS_19_23_2025"],
+    "k_terbaik_kmeans": 2,
+    "k_terbaik_fcm": 2
+  },
+  "data_mentah": [
+    {
+      "provinsi": "Aceh",
+      "RLS_2025": 10.42,
+      "HLS_2025": 14.4,
+      "APS_7_12_2025": 99.38,
+      "APS_13_15_2025": 97.65,
+      "APS_16_18_2025": 80.94,
+      "APS_19_23_2025": 34.95
+    },
+    {
+      "provinsi": "Bali",
+      "RLS_2025": 10.07,
+      "HLS_2025": 13.63,
+      "APS_7_12_2025": 99.57,
+      "APS_13_15_2025": 98.88,
+      "APS_16_18_2025": 90.68,
+      "APS_19_23_2025": 34.32
+    },
+    {
+      "provinsi": "Banten",
+      "RLS_2025": 9.82,
+      "HLS_2025": 13.11,
+      "APS_7_12_2025": 99.52,
+      "APS_13_15_2025": 97.11,
+      "APS_16_18_2025": 73.84,
+      "APS_19_23_2025": 24.45
+    },
+    {
+      "provinsi": "Bengkulu",
+      "RLS_2025": 9.71,
+      "HLS_2025": 13.76,
+      "APS_7_12_2025": 99.29,
+      "APS_13_15_2025": 97.01,
+      "APS_16_18_2025": 80.48,
+      "APS_19_23_2025": 34.18
+    },
+    {
+      "provinsi": "DI Yogyakarta",
+      "RLS_2025": 10.58,
+      "HLS_2025": 15.78,
+      "APS_7_12_2025": 99.61,
+      "APS_13_15_2025": 99.6,
+      "APS_16_18_2025": 93.03,
+      "APS_19_23_2025": 54.72
+    },
+    {
+      "provinsi": "DKI Jakarta",
+      "RLS_2025": 11.58,
+      "HLS_2025": 13.8,
+      "APS_7_12_2025": 99.32,
+      "APS_13_15_2025": 98.74,
+      "APS_16_18_2025": 88.22,
+      "APS_19_23_2025": 34.21
+    },
+    {
+      "provinsi": "Gorontalo",
+      "RLS_2025": 8.78,
+      "HLS_2025": 13.18,
+      "APS_7_12_2025": 98.85,
+      "APS_13_15_2025": 92.35,
+      "APS_16_18_2025": 72,
+      "APS_19_23_2025": 35.02
+    },
+    {
+      "provinsi": "Jambi",
+      "RLS_2025": 9.32,
+      "HLS_2025": 13.34,
+      "APS_7_12_2025": 99.45,
+      "APS_13_15_2025": 95.59,
+      "APS_16_18_2025": 74.39,
+      "APS_19_23_2025": 25.23
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "RLS_2025": 9.46,
+      "HLS_2025": 13.02,
+      "APS_7_12_2025": 99.5,
+      "APS_13_15_2025": 96.58,
+      "APS_16_18_2025": 75.8,
+      "APS_19_23_2025": 27.98
+    },
+    {
+      "provinsi": "Jawa Tengah",
+      "RLS_2025": 8.62,
+      "HLS_2025": 13.05,
+      "APS_7_12_2025": 99.54,
+      "APS_13_15_2025": 97.05,
+      "APS_16_18_2025": 77.97,
+      "APS_19_23_2025": 27.44
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "RLS_2025": 8.81,
+      "HLS_2025": 13.44,
+      "APS_7_12_2025": 99.28,
+      "APS_13_15_2025": 97.15,
+      "APS_16_18_2025": 80.96,
+      "APS_19_23_2025": 28.9
+    },
+    {
+      "provinsi": "Kalimantan Barat",
+      "RLS_2025": 8.54,
+      "HLS_2025": 12.69,
+      "APS_7_12_2025": 98.95,
+      "APS_13_15_2025": 94.36,
+      "APS_16_18_2025": 70.95,
+      "APS_19_23_2025": 26.84
+    },
+    {
+      "provinsi": "Kalimantan Selatan",
+      "RLS_2025": 9.17,
+      "HLS_2025": 13.12,
+      "APS_7_12_2025": 99.14,
+      "APS_13_15_2025": 93.82,
+      "APS_16_18_2025": 75.16,
+      "APS_19_23_2025": 30.91
+    },
+    {
+      "provinsi": "Kalimantan Tengah",
+      "RLS_2025": 9.36,
+      "HLS_2025": 12.78,
+      "APS_7_12_2025": 99.45,
+      "APS_13_15_2025": 95.74,
+      "APS_16_18_2025": 70.76,
+      "APS_19_23_2025": 24.91
+    },
+    {
+      "provinsi": "Kalimantan Timur",
+      "RLS_2025": 10.3,
+      "HLS_2025": 14.04,
+      "APS_7_12_2025": 99.64,
+      "APS_13_15_2025": 97.34,
+      "APS_16_18_2025": 84.15,
+      "APS_19_23_2025": 33.15
+    },
+    {
+      "provinsi": "Kalimantan Utara",
+      "RLS_2025": 9.69,
+      "HLS_2025": 13.31,
+      "APS_7_12_2025": 99.14,
+      "APS_13_15_2025": 95.96,
+      "APS_16_18_2025": 81.93,
+      "APS_19_23_2025": 29.25
+    },
+    {
+      "provinsi": "Kepulauan Bangka Belitung",
+      "RLS_2025": 9.09,
+      "HLS_2025": 12.5,
+      "APS_7_12_2025": 99.49,
+      "APS_13_15_2025": 92.9,
+      "APS_16_18_2025": 76.03,
+      "APS_19_23_2025": 21.13
+    },
+    {
+      "provinsi": "Kepulauan Riau",
+      "RLS_2025": 10.78,
+      "HLS_2025": 13.28,
+      "APS_7_12_2025": 99.71,
+      "APS_13_15_2025": 98.6,
+      "APS_16_18_2025": 88.24,
+      "APS_19_23_2025": 26.61
+    },
+    {
+      "provinsi": "Lampung",
+      "RLS_2025": 9,
+      "HLS_2025": 12.79,
+      "APS_7_12_2025": 99.62,
+      "APS_13_15_2025": 95.72,
+      "APS_16_18_2025": 75.35,
+      "APS_19_23_2025": 20.68
+    },
+    {
+      "provinsi": "Maluku",
+      "RLS_2025": 10.63,
+      "HLS_2025": 14.1,
+      "APS_7_12_2025": 99.56,
+      "APS_13_15_2025": 97.75,
+      "APS_16_18_2025": 77.28,
+      "APS_19_23_2025": 29.66
+    },
+    {
+      "provinsi": "Maluku Utara",
+      "RLS_2025": 9.78,
+      "HLS_2025": 13.76,
+      "APS_7_12_2025": 99.04,
+      "APS_13_15_2025": 97.08,
+      "APS_16_18_2025": 79.62,
+      "APS_19_23_2025": 25.38
+    },
+    {
+      "provinsi": "Nusa Tenggara Barat",
+      "RLS_2025": 8.87,
+      "HLS_2025": 13.99,
+      "APS_7_12_2025": 99.38,
+      "APS_13_15_2025": 96.92,
+      "APS_16_18_2025": 79.21,
+      "APS_19_23_2025": 28.88
+    },
+    {
+      "provinsi": "Nusa Tenggara Timur",
+      "RLS_2025": 8.88,
+      "HLS_2025": 13.34,
+      "APS_7_12_2025": 98.89,
+      "APS_13_15_2025": 95.44,
+      "APS_16_18_2025": 76.65,
+      "APS_19_23_2025": 31.41
+    },
+    {
+      "provinsi": "Papua",
+      "RLS_2025": 10.65,
+      "HLS_2025": 13.94,
+      "APS_7_12_2025": 97.51,
+      "APS_13_15_2025": 97.32,
+      "APS_16_18_2025": 81.78,
+      "APS_19_23_2025": 38.16
+    },
+    {
+      "provinsi": "Papua Barat",
+      "RLS_2025": 9.9,
+      "HLS_2025": 13.21,
+      "APS_7_12_2025": 97.59,
+      "APS_13_15_2025": 96.22,
+      "APS_16_18_2025": 77.53,
+      "APS_19_23_2025": 34.53
+    },
+    {
+      "provinsi": "Papua Barat Daya",
+      "RLS_2025": 10.6,
+      "HLS_2025": 13.89,
+      "APS_7_12_2025": 98.67,
+      "APS_13_15_2025": 96.38,
+      "APS_16_18_2025": 81.7,
+      "APS_19_23_2025": 35.19
+    },
+    {
+      "provinsi": "Papua Pegunungan",
+      "RLS_2025": 4.76,
+      "HLS_2025": 9.98,
+      "APS_7_12_2025": 82.24,
+      "APS_13_15_2025": 71.08,
+      "APS_16_18_2025": 50.79,
+      "APS_19_23_2025": 12.48
+    },
+    {
+      "provinsi": "Papua Selatan",
+      "RLS_2025": 8.87,
+      "HLS_2025": 12.68,
+      "APS_7_12_2025": 91.65,
+      "APS_13_15_2025": 89.29,
+      "APS_16_18_2025": 66.97,
+      "APS_19_23_2025": 27.57
+    },
+    {
+      "provinsi": "Papua Tengah",
+      "RLS_2025": 6.27,
+      "HLS_2025": 9.64,
+      "APS_7_12_2025": 80.13,
+      "APS_13_15_2025": 67.86,
+      "APS_16_18_2025": 44.61,
+      "APS_19_23_2025": 15.48
+    },
+    {
+      "provinsi": "Riau",
+      "RLS_2025": 9.8,
+      "HLS_2025": 13.44,
+      "APS_7_12_2025": 99.74,
+      "APS_13_15_2025": 95.47,
+      "APS_16_18_2025": 77.42,
+      "APS_19_23_2025": 33.03
+    },
+    {
+      "provinsi": "Sulawesi Barat",
+      "RLS_2025": 8.91,
+      "HLS_2025": 12.9,
+      "APS_7_12_2025": 98.56,
+      "APS_13_15_2025": 92.3,
+      "APS_16_18_2025": 73.22,
+      "APS_19_23_2025": 23.55
+    },
+    {
+      "provinsi": "Sulawesi Selatan",
+      "RLS_2025": 9.38,
+      "HLS_2025": 13.56,
+      "APS_7_12_2025": 99.21,
+      "APS_13_15_2025": 94.22,
+      "APS_16_18_2025": 75.94,
+      "APS_19_23_2025": 33.8
+    },
+    {
+      "provinsi": "Sulawesi Tengah",
+      "RLS_2025": 9.38,
+      "HLS_2025": 13.35,
+      "APS_7_12_2025": 98.56,
+      "APS_13_15_2025": 94.58,
+      "APS_16_18_2025": 75.36,
+      "APS_19_23_2025": 26.5
+    },
+    {
+      "provinsi": "Sulawesi Tenggara",
+      "RLS_2025": 9.9,
+      "HLS_2025": 13.72,
+      "APS_7_12_2025": 99.05,
+      "APS_13_15_2025": 96.53,
+      "APS_16_18_2025": 79.58,
+      "APS_19_23_2025": 33.67
+    },
+    {
+      "provinsi": "Sulawesi Utara",
+      "RLS_2025": 10.1,
+      "HLS_2025": 12.98,
+      "APS_7_12_2025": 99.28,
+      "APS_13_15_2025": 96.11,
+      "APS_16_18_2025": 71.45,
+      "APS_19_23_2025": 25.57
+    },
+    {
+      "provinsi": "Sumatera Barat",
+      "RLS_2025": 10.03,
+      "HLS_2025": 14.31,
+      "APS_7_12_2025": 99.63,
+      "APS_13_15_2025": 97,
+      "APS_16_18_2025": 85.04,
+      "APS_19_23_2025": 38.84
+    },
+    {
+      "provinsi": "Sumatera Selatan",
+      "RLS_2025": 9.28,
+      "HLS_2025": 12.65,
+      "APS_7_12_2025": 99.5,
+      "APS_13_15_2025": 95.68,
+      "APS_16_18_2025": 73.78,
+      "APS_19_23_2025": 21.24
+    },
+    {
+      "provinsi": "Sumatera Utara",
+      "RLS_2025": 10.29,
+      "HLS_2025": 13.5,
+      "APS_7_12_2025": 99.54,
+      "APS_13_15_2025": 97.67,
+      "APS_16_18_2025": 77.51,
+      "APS_19_23_2025": 30.48
+    }
+  ],
+  "evaluasi": [
+    {
+      "Metode": "K-Means",
+      "k": 2,
+      "Silhouette": 0.7958,
+      "SSE": 76.6186,
+      "FPC": null,
+      "PE": null,
+      "XB": null
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 2,
+      "Silhouette": 0.7958,
+      "SSE": null,
+      "FPC": 0.953,
+      "PE": 0.1045,
+      "XB": 0.026
+    },
+    {
+      "Metode": "K-Means",
+      "k": 3,
+      "Silhouette": 0.3828,
+      "SSE": 44.1918,
+      "FPC": null,
+      "PE": null,
+      "XB": null
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 3,
+      "Silhouette": 0.3828,
+      "SSE": null,
+      "FPC": 0.7217,
+      "PE": 0.4644,
+      "XB": 0.2673
+    },
+    {
+      "Metode": "K-Means",
+      "k": 4,
+      "Silhouette": 0.3721,
+      "SSE": 31.0699,
+      "FPC": null,
+      "PE": null,
+      "XB": null
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 4,
+      "Silhouette": 0.2682,
+      "SSE": null,
+      "FPC": 0.5793,
+      "PE": 0.7505,
+      "XB": 0.4071
+    },
+    {
+      "Metode": "K-Means",
+      "k": 5,
+      "Silhouette": 0.2849,
+      "SSE": 24.5218,
+      "FPC": null,
+      "PE": null,
+      "XB": null
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 5,
+      "Silhouette": 0.2727,
+      "SSE": null,
+      "FPC": 0.5623,
+      "PE": 0.8119,
+      "XB": 0.3593
+    },
+    {
+      "Metode": "K-Means",
+      "k": 6,
+      "Silhouette": 0.2942,
+      "SSE": 19.8344,
+      "FPC": null,
+      "PE": null,
+      "XB": null
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 6,
+      "Silhouette": 0.2074,
+      "SSE": null,
+      "FPC": 0.4928,
+      "PE": 0.9934,
+      "XB": 0.4418
+    }
+  ],
+  "distribusi": [
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 2,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 36
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 2,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "K-Means",
+      "k": 2,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "K-Means",
+      "k": 2,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 36
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 3,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 3,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 15
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 3,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 21
+    },
+    {
+      "Metode": "K-Means",
+      "k": 3,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "K-Means",
+      "k": 3,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 15
+    },
+    {
+      "Metode": "K-Means",
+      "k": 3,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 21
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 4,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 13
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 4,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 13
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 4,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 4,
+      "Cluster": "4",
+      "Jumlah_Provinsi": 10
+    },
+    {
+      "Metode": "K-Means",
+      "k": 4,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "K-Means",
+      "k": 4,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 1
+    },
+    {
+      "Metode": "K-Means",
+      "k": 4,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 15
+    },
+    {
+      "Metode": "K-Means",
+      "k": 4,
+      "Cluster": "4",
+      "Jumlah_Provinsi": 20
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 5,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 11
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 5,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 13
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 5,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 11
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 5,
+      "Cluster": "4",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 5,
+      "Cluster": "5",
+      "Jumlah_Provinsi": 1
+    },
+    {
+      "Metode": "K-Means",
+      "k": 5,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 1
+    },
+    {
+      "Metode": "K-Means",
+      "k": 5,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 13
+    },
+    {
+      "Metode": "K-Means",
+      "k": 5,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "K-Means",
+      "k": 5,
+      "Cluster": "4",
+      "Jumlah_Provinsi": 13
+    },
+    {
+      "Metode": "K-Means",
+      "k": 5,
+      "Cluster": "5",
+      "Jumlah_Provinsi": 9
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 6,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 1
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 6,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 9
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 6,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 10
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 6,
+      "Cluster": "4",
+      "Jumlah_Provinsi": 7
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 6,
+      "Cluster": "5",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "Fuzzy C-Means",
+      "k": 6,
+      "Cluster": "6",
+      "Jumlah_Provinsi": 9
+    },
+    {
+      "Metode": "K-Means",
+      "k": 6,
+      "Cluster": "1",
+      "Jumlah_Provinsi": 9
+    },
+    {
+      "Metode": "K-Means",
+      "k": 6,
+      "Cluster": "2",
+      "Jumlah_Provinsi": 1
+    },
+    {
+      "Metode": "K-Means",
+      "k": 6,
+      "Cluster": "3",
+      "Jumlah_Provinsi": 12
+    },
+    {
+      "Metode": "K-Means",
+      "k": 6,
+      "Cluster": "4",
+      "Jumlah_Provinsi": 2
+    },
+    {
+      "Metode": "K-Means",
+      "k": 6,
+      "Cluster": "5",
+      "Jumlah_Provinsi": 1
+    },
+    {
+      "Metode": "K-Means",
+      "k": 6,
+      "Cluster": "6",
+      "Jumlah_Provinsi": 13
+    }
+  ],
+  "cluster_kmeans": [
+    {
+      "Provinsi": "Aceh",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Bali",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Banten",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Bengkulu",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "DI Yogyakarta",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "DKI Jakarta",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Gorontalo",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Jambi",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Jawa Barat",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Jawa Tengah",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Jawa Timur",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Kalimantan Barat",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Kalimantan Selatan",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Kalimantan Tengah",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Kalimantan Timur",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Kalimantan Utara",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Kepulauan Bangka Belitung",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Kepulauan Riau",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Lampung",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Maluku",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Maluku Utara",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Nusa Tenggara Barat",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Nusa Tenggara Timur",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Papua",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Papua Barat",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Papua Barat Daya",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Papua Pegunungan",
+      "Cluster": 1
+    },
+    {
+      "Provinsi": "Papua Selatan",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Papua Tengah",
+      "Cluster": 1
+    },
+    {
+      "Provinsi": "Riau",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Sulawesi Barat",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Sulawesi Selatan",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Sulawesi Tengah",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Sulawesi Tenggara",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Sulawesi Utara",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Sumatera Barat",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Sumatera Selatan",
+      "Cluster": 2
+    },
+    {
+      "Provinsi": "Sumatera Utara",
+      "Cluster": 2
+    }
+  ],
+  "cluster_fcm": [
+    {
+      "Provinsi": "Aceh",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Bali",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Banten",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Bengkulu",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "DI Yogyakarta",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "DKI Jakarta",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Gorontalo",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Jambi",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Jawa Barat",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Jawa Tengah",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Jawa Timur",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Kalimantan Barat",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Kalimantan Selatan",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Kalimantan Tengah",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Kalimantan Timur",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Kalimantan Utara",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Kepulauan Bangka Belitung",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Kepulauan Riau",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Lampung",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Maluku",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Maluku Utara",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Nusa Tenggara Barat",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Nusa Tenggara Timur",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Papua",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Papua Barat",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Papua Barat Daya",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Papua Pegunungan",
+      "Cluster_Dominan": 2
+    },
+    {
+      "Provinsi": "Papua Selatan",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Papua Tengah",
+      "Cluster_Dominan": 2
+    },
+    {
+      "Provinsi": "Riau",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Sulawesi Barat",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Sulawesi Selatan",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Sulawesi Tengah",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Sulawesi Tenggara",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Sulawesi Utara",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Sumatera Barat",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Sumatera Selatan",
+      "Cluster_Dominan": 1
+    },
+    {
+      "Provinsi": "Sumatera Utara",
+      "Cluster_Dominan": 1
+    }
+  ],
+  "profil_kmeans": [
+    {
+      "Cluster": "1",
+      "Jumlah_Provinsi": 2,
+      "RLS_2025": 5.515,
+      "HLS_2025": 9.81,
+      "APS_7_12_2025": 81.185,
+      "APS_13_15_2025": 69.47,
+      "APS_16_18_2025": 47.7,
+      "APS_19_23_2025": 13.98
+    },
+    {
+      "Cluster": "2",
+      "Jumlah_Provinsi": 36,
+      "RLS_2025": 9.6764,
+      "HLS_2025": 13.4539,
+      "APS_7_12_2025": 98.9947,
+      "APS_13_15_2025": 96.0586,
+      "APS_16_18_2025": 78.3589,
+      "APS_19_23_2025": 30.3428
+    }
+  ],
+  "profil_fcm": [
+    {
+      "Cluster": "1",
+      "Jumlah_Provinsi": 36,
+      "RLS_2025": 9.6764,
+      "HLS_2025": 13.4539,
+      "APS_7_12_2025": 98.9947,
+      "APS_13_15_2025": 96.0586,
+      "APS_16_18_2025": 78.3589,
+      "APS_19_23_2025": 30.3428
+    },
+    {
+      "Cluster": "2",
+      "Jumlah_Provinsi": 2,
+      "RLS_2025": 5.515,
+      "HLS_2025": 9.81,
+      "APS_7_12_2025": 81.185,
+      "APS_13_15_2025": 69.47,
+      "APS_16_18_2025": 47.7,
+      "APS_19_23_2025": 13.98
+    }
+  ]
+}
